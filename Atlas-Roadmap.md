@@ -37,9 +37,9 @@ As an example, in one of the NW platform, such content is associated to creative
 
 NW platforms experimented on versions to gamify knowledge networks, to engage in learning, discovery and production of new knowledge, and accompany people to reach out to new knowledge areas, starting from own point of view and initial background.
 
-![Figure 2 - Gamification of knowledge - Help Elon Musk to reach out to Mars: orient him with a map on steps to do!] (https://raw.githubusercontent.com/gg4u/nifty/master/demo/images/Gamify-ElonMusk-Mars.png)
+![Figure 2 - Gamification of knowledge - Help Elon Musk to reach out to Mars: orient him with a map on steps to do!] (https://github.com/gg4u/nifty/blob/master/demo/images/Gamify-ElonMusk-Mars.png)
 
-![Figure 3 - Gamification of knowledge - Help Democracy to reach out to Science: what is in between ?] (https://raw.githubusercontent.com/gg4u/nifty/master/demo/images/Gamify-Democracy-Science.png)
+![Figure 3 - Gamification of knowledge - Help Democracy to reach out to Science: what is in between ?] (https://github.com/gg4u/nifty/blob/master/demo/images/Gamify-Democracy-Science.png)
 
 
 CM invested in aggregating web sources pertaining to blockchain and, particularly, in sources about training and how-tos.
