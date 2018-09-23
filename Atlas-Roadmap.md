@@ -25,8 +25,6 @@ The Atlas of Human Knowledge was a service initially designed for my former co-f
 
 Nifty.works [NW] are Google Maps for knowledge discovery.
 
-ChainMap [CM] aggregates content focused on blockchain domain, to help connect experts in industry via learning and training material.
-
 NW invested in developing knowledge discovery services and experiences, to allow search for connections in between of entities and uncover paths to discover, overview and summarise new knowledge, by showing and explaining the "steps-to-do" to tap into a subject and “things-to-know” that contextualise that subject.
 
 NW platforms associate multipartite knowledge networks [from here on, the Network] to a list of contents that can be crowd-sourced or produced by third-parties.
@@ -43,7 +41,7 @@ NW platforms experimented on versions to gamify knowledge networks, to engage in
 
 ## Partnership for associating user-driven content to knowledge networks - tests to divulge blockchain expertise
 
-ChainMap [CM] invested in aggregating web sources pertaining to blockchain and, particularly, in sources about training and how-tos.
+ChainMap [CM] aggregates content focused on blockchain domain, to help connect experts in industry via learning and training material.
 
 CM will invest in associating smart-contracts in uploading and consuming content.
 
