@@ -17,9 +17,9 @@ Nifty.works is interested in partnership to embed knowledge discovery platforms 
 
 The following defines test 0 of roadmap to deploy Atlas project.
 
-# TEST 0 - Creation of Atlas to collect knowledge maps focused on blockchain domain, to explain to the public key concepts about blockchain area.
- 
-## Partner -  ChainMap - aggregating content focused on blockchain
+# Roadmap - Atlas of Human Knowledge 2.0
+
+The Atlas of Human Knowledge was a service initially designed for my former co-founder project, in this new version newly redesigned.
 
 ### Abstract
 
@@ -41,8 +41,9 @@ NW platforms experimented on versions to gamify knowledge networks, to engage in
 
 ![Figure 3 - Gamification of knowledge - Help Democracy to reach out to Science: what is in between ?] (https://github.com/gg4u/nifty/blob/master/demo/images/Gamify-Democracy-Science.png)
 
+## Partnership for associating user-driven content to knowledge networks - tests to divulge blockchain expertise
 
-CM invested in aggregating web sources pertaining to blockchain and, particularly, in sources about training and how-tos.
+ChainMap [CM] invested in aggregating web sources pertaining to blockchain and, particularly, in sources about training and how-tos.
 
 CM will invest in associating smart-contracts in uploading and consuming content.
 
@@ -64,11 +65,10 @@ Subject := a knowledge area defined by a set of edges and set of nodes
 
 Path := a sequence of vertices in a map
 
-# RoadMap
-
-## Test 0 
 
 ### Objective 
+
+Creation of Atlas to collect knowledge maps focused on blockchain domain, to explain to the public key concepts about blockchain area.
 
 Scope: test knowledge map as tool to engage in learning and discovery of training material.
 
