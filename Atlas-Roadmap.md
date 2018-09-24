@@ -39,7 +39,8 @@ NW platforms experimented on versions to gamify knowledge networks, to engage in
 
 ![Figure 3 - Gamification of knowledge - Help Democracy to reach out to Science](https://github.com/gg4u/nifty/blob/master/demo/images/Gamify-Democracy-Science.png)
 
-## Partnership for associating user-driven content to knowledge networks - tests to divulge blockchain expertise
+## Partnership for associating user-driven content to knowledge networks
+### Tests to divulge blockchain expertise with ChainMap
 
 ChainMap [CM] aggregates content focused on blockchain domain, to help connect experts in industry via learning and training material.
 
